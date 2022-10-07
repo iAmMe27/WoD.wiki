@@ -1,1 +1,1 @@
-Welcome to the WoD wiki!
+Links are over there >>
