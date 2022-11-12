@@ -104,6 +104,8 @@
 
 [LewdMarks 1.4](https://www.loverslab.com/files/file/10235-lewdmarks-looksmenu-overlays/)
 
+[Nuka Ride 5.1.5](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
+
 [M.C.G. FO4 v2.12.50](https://www.loverslab.com/files/file/8744-aaf-mcg-extended-social-interactions/)
 
 [MTM 3B OCBP - OCBPC Physics and Collision Preset - Beta](https://www.loverslab.com/files/file/18736-mtm-3bbb-ocbp-ocbpc-physics-preset-cbbe-fusion-girl-wonder-body-enhanced-vanilla-bodies-janebod-extended-vanilla-more/)
@@ -112,9 +114,7 @@
 
 [Nuka Ride 5 Bodyslide for Fusion Girl](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
 
-[Nuka Ride 5.0.5 xVASynth voiceover by Axary](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
-
-[Nuka Ride 5.0.7](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
+[Nuka Ride 5.1 xVASynth voiceover by Axary](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
 
 [OCBPC-0.3-ZeX4](https://www.loverslab.com/files/file/18605-ocbpc-for-fallout-4/)
 
@@ -195,3 +195,9 @@
 [MSWL_llamaCompanionHeather_Patch_v2.1](https://www.loverslab.com/files/file/22470-aaf-moring-sex-with-lover-heather-casdin-v2-patch/)
 
 [AAF_AutonomyEnhanced_v2.75](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
+
+[Boston Devious Helper v0.3.21](https://www.loverslab.com/files/file/11699-boston-devious-helper-alpha/)
+
+[Boston Devious HelperNo_AWKCR](https://www.loverslab.com/topic/138017-boston-devious-helper-alpha/page/54/#comment-3546256)
+
+[MWOW Cleaning Mod v1.6.1_ESL](https://www.loverslab.com/files/file/21542-more-ways-of-washing/)
