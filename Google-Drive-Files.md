@@ -1,6 +1,6 @@
 [Immersive Cube Maps-35133-1-1-1540945625](https://drive.google.com/file/d/1VTi8QCFq7GUfoUGUeDkEiwPSJtsRw_88/view)
 
-[BT3-Dec2022-R2](https://drive.google.com/file/d/1R3UtK7aA3WsYfNMJXFunRNrOCrr4dO4y/view)
+[BT3-Dec2022](https://drive.google.com/file/d/1R3UtK7aA3WsYfNMJXFunRNrOCrr4dO4y/view)
 
 [Vault-Tec Armor AIO v1.1 by Dantemk2](https://drive.google.com/file/d/1ryL-5BmzKCL2R8egljjC2bf_ClNfOI5n)
 
