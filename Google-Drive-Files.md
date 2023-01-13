@@ -2,6 +2,8 @@
 
 [BT3-Dec2022](https://drive.google.com/file/d/1R3UtK7aA3WsYfNMJXFunRNrOCrr4dO4y/view)
 
+[FusionGirl-0322](https://drive.google.com/file/d/17risPk85w0kQcdNicacpE8krW8tKF3sM/view)
+
 [Vault-Tec Armor AIO v1.1 by Dantemk2](https://drive.google.com/file/d/1ryL-5BmzKCL2R8egljjC2bf_ClNfOI5n)
 
 [ZeX-ExtendedSkeletonV5](https://drive.google.com/file/d/1eAUcQ79tgXzDhRCvnpH6WhNfaKFsjh3a/view)
