@@ -8,8 +8,6 @@
 
 [AAF Violate Purgatory 1.2](https://www.loverslab.com/files/file/9736-bad-end-purgatory/)
 
-[AAFMorningSexWithLover_v1.2.1](https://www.loverslab.com/files/file/7978-aaf-morning-sex-with-lover/)
-
 [AAF_FamilyPlanningEnhanced_4.025](https://www.loverslab.com/files/file/16429-aaf-family-planning-enhanced-redux/)
 
 [AAF_VanillaKinkyCreatureAnimations_Themes_V210819.0](https://www.loverslab.com/files/file/7720-fo4-aaf-themes-vanillasexanimations-kinkyaggressive-and-creaturesexanimations/)
@@ -19,8 +17,6 @@
 [AAF_Violate_V1.60 Beta 4 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
 
 [Alex Stripper Pole 3.1 B](https://www.loverslab.com/files/file/15341-stripper-pole/)
-
-[Assimilation v2.7](https://www.loverslab.com/files/file/15642-assimilation/)
 
 [Better Living Through Cumistry v1.09](https://www.loverslab.com/files/file/20173-better-living-through-cumistry/)
 
@@ -33,8 +29,6 @@
 [CombatStripLite1.6.1](https://www.loverslab.com/files/file/5275-combat-strip-lite-6142022/)
 
 [Commonwealth Captives v0.99](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
-
-[Crackle_1.0.7](https://www.loverslab.com/files/file/12380-crackle-comforting-fires-for-the-discerning-hobo/)
 
 [Craftable Bad End Furniture 1.0](https://www.loverslab.com/files/file/10284-craftable-bad-end-animation-pack-furniture/)
 
@@ -96,8 +90,6 @@
 
 [LewdMarks 1.4](https://www.loverslab.com/files/file/10235-lewdmarks-looksmenu-overlays/)
 
-[M.C.G. FO4 v2.12.50](https://www.loverslab.com/files/file/8744-aaf-mcg-extended-social-interactions/)
-
 [MTM 3B OCBP - OCBPC Physics and Collision Preset - Beta](https://www.loverslab.com/files/file/18736-mtm-3bbb-ocbp-ocbpc-physics-preset-cbbe-fusion-girl-wonder-body-enhanced-vanilla-bodies-janebod-extended-vanilla-more/)
 
 [Mutated Lust v1.3](https://www.loverslab.com/files/file/6114-mutated-lust-81419/)
@@ -110,13 +102,13 @@
 
 [Perverted Perks. Idior Slut Compatible](https://www.loverslab.com/files/file/2516-perverted-perks/)
 
+[SexHarassment1.17.4](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-1032022/)
+
 [Raider Dismember Replacer Female](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
 [Raider Dismember Replacer Male](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
 [Raider Pet v1_4 Localized](https://www.loverslab.com/files/file/8238-raider-pet/)
-
-[SexHarassment1.17.3](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-1032022/)
 
 [SexAttributes2.7.3](https://www.loverslab.com/files/file/5436-aaf-sex-attributes-framework-272020/)
 
@@ -180,11 +172,7 @@
 
 [DD Bench Unlock 1.06](https://www.loverslab.com/files/file/17448-dd-armorbench-unlocker/)
 
-[MSWL_llamaCompanionHeather_Patch_v2.1](https://www.loverslab.com/files/file/22470-aaf-moring-sex-with-lover-heather-casdin-v2-patch/)
-
 [AAF_AutonomyEnhanced_v2.75](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
-
-[1399440034_UAPv2.6.63-1](https://www.loverslab.com/files/file/11033-uap-ultimate-aaf-patch/)
 
 [1918862772_SplashzonesNSFWTextureMashupAiO2.2](https://www.loverslab.com/files/file/19199-splashzones-nsfw-texture-replacer-mashup/)
 
@@ -195,3 +183,9 @@
 [MWOW Cleaning Mod v1.6.1_ESL](https://www.loverslab.com/files/file/21542-more-ways-of-washing/)
 
 [Human Resources 10 Voicefiles (1)](https://www.loverslab.com/files/file/15000-human-resources/)
+
+[1399440034_UAPv2.6.63-1](https://www.loverslab.com/files/file/11033-uap-ultimate-aaf-patch/)
+
+[Crackle_1.0.7](https://www.loverslab.com/files/file/12380-crackle-comforting-fires-for-the-discerning-hobo/)
+
+[CC Outfit Injector v1.15]("https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/\r\nprompt=CC Outfit Injector v1.15.zip\r\nremoved=false\r\n")
