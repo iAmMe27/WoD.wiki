@@ -188,7 +188,7 @@
 
 [Crackle_1.0.7](https://www.loverslab.com/files/file/12380-crackle-comforting-fires-for-the-discerning-hobo/)
 
-[CC Outfit Injector v1.15]("https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/\r\nprompt=CC Outfit Injector v1.15.zip\r\nremoved=false\r\n")
+[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/)
 
 [Nuka Ride 6.0 xVASynth voiceover by Axary](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
 
