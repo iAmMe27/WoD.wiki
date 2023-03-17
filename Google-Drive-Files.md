@@ -1,7 +1,5 @@
 [FusionGirl-0223](https://drive.google.com/file/d/17risPk85w0kQcdNicacpE8krW8tKF3sM/view)
 
-[ZeX-ZBG-0223](https://drive.google.com/file/d/1_BWhGK3Jm8cyPCIp9xREvofWbNZCsNkP/view)
-
 [BT3-Jan2023-R1](https://drive.google.com/file/d/1MF-RxZgrO0GFf3-_zUxB-0gAR2H1oFoW/view)
 
 [ZeX-ExtendedSkeletonV5](https://drive.google.com/file/d/1eAUcQ79tgXzDhRCvnpH6WhNfaKFsjh3a/view)
