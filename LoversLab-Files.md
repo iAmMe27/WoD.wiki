@@ -160,7 +160,7 @@
 
 [Whistle Sound Replacer](https://www.loverslab.com/files/file/11703-aaf-spectators/)
 
-[Nuka Ride 6.0.5](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
+[Nuka Ride 6.1.0](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
 
 [ZaZOut4 V0.0.3.3](https://www.loverslab.com/files/file/18697-zazout4-repack/)
 
@@ -190,7 +190,7 @@
 
 [CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/)
 
-[Nuka Ride 6.0 xVASynth voiceover by Axary](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
+[Nuka Ride 6.1 xVASynth voiceover by Axary](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
 
 [950311032_SavageCabbagesAnimationPackV1.2.9](https://www.loverslab.com/files/file/5983-my-animation-pack-updated-301222/)
 
