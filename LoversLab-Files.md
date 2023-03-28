@@ -182,7 +182,7 @@
 
 [Crackle_1.0.7](https://www.loverslab.com/files/file/12380-crackle-comforting-fires-for-the-discerning-hobo/)
 
-[CC Outfit Injector v1.15]("https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/\r\nprompt=CC Outfit Injector v1.15.zip\r\nremoved=false\r\n")
+[CC Outfit Injector v1.15]("https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/")
 
 [950311032_SavageCabbagesAnimationPackV1.2.9](https://www.loverslab.com/files/file/5983-my-animation-pack-updated-301222/)
 
