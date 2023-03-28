@@ -10,8 +10,6 @@
 
 [AAF_VanillaKinkyCreatureAnimations_Themes_V210819.0](https://www.loverslab.com/files/file/7720-fo4-aaf-themes-vanillasexanimations-kinkyaggressive-and-creaturesexanimations/)
 
-[AAF_Vanilla_Fudge_v_1_6_4_3_resaved](https://www.loverslab.com/files/file/7987-aaf-vanilla-fudge/)
-
 [AAF_Violate_V1.60 Beta 4 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
 
 [Better Living Through Cumistry v1.09](https://www.loverslab.com/files/file/20173-better-living-through-cumistry/)
@@ -76,8 +74,6 @@
 
 [BraveAnims 1.3 fomod](https://www.loverslab.com/files/file/15429-braves-animations/)
 
-[Kawaii_Waifu_Outfits](https://www.loverslab.com/files/file/14107-fallout-4-kawaii-waifu-outfits/)
-
 [KLPostersAdult_v_4_1](https://www.loverslab.com/files/file/9458-vault-tec-breeding-posters-adult-version/)
 
 [lePiercings Fusion Girl 2.1.0](https://www.loverslab.com/files/file/9892-lordescobars-moddable-piercings-fusion-girl-cbbe-fixed/)
@@ -117,8 +113,6 @@
 [Rogg DD Items Manager v1.0.3](https://www.loverslab.com/files/file/5259-roggvirs-dd-items-manager/)
 
 [Rogg No-Strip Items Manager v1.0.1](https://www.loverslab.com/files/file/5258-roggvirs-no-strip-items-manager/)
-
-[Rogue Sexbot v1_6 Localized](https://www.loverslab.com/files/file/6547-rogue-sexbot/)
 
 [RSE_II_Resources_ESM (v1.0)](https://www.loverslab.com/files/file/9023-aaf-rse-ii-framework-resources-esm-011020/)
 
@@ -160,13 +154,13 @@
 
 [Whistle Sound Replacer](https://www.loverslab.com/files/file/11703-aaf-spectators/)
 
-[Nuka Ride 6.1.0](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
-
 [ZaZOut4 V0.0.3.3](https://www.loverslab.com/files/file/18697-zazout4-repack/)
 
 [1387286231_UAPv2.6.64-1](https://www.loverslab.com/files/file/11033-uap-ultimate-aaf-patch/)
 
 [AAF_AutonomyEnhanced_v2.75](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
+
+[Nuka Ride 6.1.1](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
 
 [MTM 3B OCBP - OCBPC Physics and Collision Preset - Beta](https://www.loverslab.com/files/file/18736-mtm-3bbb-ocbp-ocbpc-physics-preset-cbbe-fusion-girl-wonder-body-enhanced-vanilla-bodies-janebod-extended-vanilla-more/)
 
@@ -188,9 +182,7 @@
 
 [Crackle_1.0.7](https://www.loverslab.com/files/file/12380-crackle-comforting-fires-for-the-discerning-hobo/)
 
-[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/)
-
-[Nuka Ride 6.1 xVASynth voiceover by Axary](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
+[CC Outfit Injector v1.15]("https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/\r\nprompt=CC Outfit Injector v1.15.zip\r\nremoved=false\r\n")
 
 [950311032_SavageCabbagesAnimationPackV1.2.9](https://www.loverslab.com/files/file/5983-my-animation-pack-updated-301222/)
 
@@ -198,4 +190,6 @@
 
 [AAF-Creature-Resources v1.1.6-1](https://www.loverslab.com/files/file/9465-aaf-creature-resources/)
 
-[Nuka Ride 6 Bodyslide for Fusion Girl by N.Gamma 1.01](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
+[Nuka Ride 6.1 xVASynth voiceover by Axary](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
+
+[Nuka Ride 6 Bodyslide for Fusion Girl by N.Gamma 1.02](https://www.loverslab.com/files/file/18178-aaf-nuka-ride-a-porn-studio-mod/)
