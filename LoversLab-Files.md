@@ -22,8 +22,6 @@
 
 [CombatStripLite1.6.1](https://www.loverslab.com/files/file/5275-combat-strip-lite-6142022/)
 
-[Commonwealth Captives v0.99](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
-
 [Craftable Bad End Furniture 1.0](https://www.loverslab.com/files/file/10284-craftable-bad-end-animation-pack-furniture/)
 
 [Crazy_Animations (Mod Manager Gun Version) -  3-11-17](https://www.loverslab.com/files/file/3288-crazy6987-sex-animation/)
@@ -41,8 +39,6 @@
 [DanksMags](https://www.loverslab.com/files/file/13262-danks-magazine-replacer/)
 
 [dcc-potc-v112-slot57](https://www.loverslab.com/files/file/2664-plugs-of-the-commonwealth/)
-
-[DD Slave Heels Amputee FG BODYSLIDE FILES](https://www.loverslab.com/files/file/16611-wb-amputee-body-looksmenu-skin-override/)
 
 [DD_LegAnimOverride](https://www.loverslab.com/files/file/11855-dd-walking-anim-replacer/)
 
@@ -70,7 +66,9 @@
 
 [Hospitality.0.0.2](https://www.loverslab.com/files/file/11360-aaf-hospitality/)
 
-[AAF_SEU_V1.15](https://www.loverslab.com/files/file/7281-aaf-sex-em-up/)
+[SexHarassment1.18.1](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-1032022/)
+
+[NativeSync_v1.1.0](https://www.loverslab.com/files/file/25277-aaf-nativesync/)
 
 [BraveAnims 1.3 fomod](https://www.loverslab.com/files/file/15429-braves-animations/)
 
@@ -90,7 +88,7 @@
 
 [Perverted Perks. Idior Slut Compatible](https://www.loverslab.com/files/file/2516-perverted-perks/)
 
-[SexHarassment1.17.4](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-1032022/)
+[AAF_SEU_V1.16](https://www.loverslab.com/files/file/7281-aaf-sex-em-up/)
 
 [Raider Dismember Replacer Female](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
@@ -150,7 +148,7 @@
 
 [INVB_OverlayFramework v2.15b](https://www.loverslab.com/files/file/14263-random-overlay-framework/)
 
-[WhippedAndBranded2.4](https://www.loverslab.com/files/file/16611-wb-whipping-spanking-branding-amputee-looksmenu-overlays-female/)
+[Commonwealth Captives v1.00](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
 
 [Whistle Sound Replacer](https://www.loverslab.com/files/file/11703-aaf-spectators/)
 
@@ -180,9 +178,7 @@
 
 [Rainmaker animations 1.0](https://www.loverslab.com/files/file/18902-rain-maker-animations/)
 
-[Crackle_1.0.7](https://www.loverslab.com/files/file/12380-crackle-comforting-fires-for-the-discerning-hobo/)
-
-[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/)
+[CC Outfit Injector v1.15]("https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/\r\nprompt=CC Outfit Injector v1.15.zip\r\nremoved=false\r\n")
 
 [950311032_SavageCabbagesAnimationPackV1.2.9](https://www.loverslab.com/files/file/5983-my-animation-pack-updated-301222/)
 
