@@ -168,7 +168,7 @@
 
 [AnimationsAddonsAndFixes10.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
-[CC Outfit Injector v1.15]("https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector")
+[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector)
 
 [1501125251_Devious_Devices_Fusion_Girl_BodySlide_Conversion_(HHS)_1.3.4](https://www.loverslab.com/topic/134646-devious-devices-fusion-girl-bodyslide-conversion-hhs%EF%BB%BF/?do=findComment&comment=3677125)
 
