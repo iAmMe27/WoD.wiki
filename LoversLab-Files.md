@@ -10,8 +10,6 @@
 
 [AAF_VanillaKinkyCreatureAnimations_Themes_V210819.0](https://www.loverslab.com/files/file/7720-fo4-aaf-themes-vanillasexanimations-kinkyaggressive-and-creaturesexanimations/)
 
-[AAF_Violate_V1.60 Beta 4 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
-
 [Better Living Through Cumistry v1.09](https://www.loverslab.com/files/file/20173-better-living-through-cumistry/)
 
 [bp70FO4sexanimations_2.8](https://www.loverslab.com/files/file/5205-aaf-bp70s-fallout-4-sex-anims-28-20-9-2021/)
@@ -168,10 +166,12 @@
 
 [AnimationsAddonsAndFixes10.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
-[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector)
+[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/)
 
 [1501125251_Devious_Devices_Fusion_Girl_BodySlide_Conversion_(HHS)_1.3.4](https://www.loverslab.com/topic/134646-devious-devices-fusion-girl-bodyslide-conversion-hhs%EF%BB%BF/?do=findComment&comment=3677125)
 
 [AAF-Creature-Resources v1.1.6-1](https://www.loverslab.com/files/file/9465-aaf-creature-resources/)
 
 [849639123_SavageCabbagesAnimationPackV1.3.0](https://www.loverslab.com/files/file/5983-my-animation-pack-updated-150423/)
+
+[AAF_Violate_V1.60 Beta 5 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
