@@ -2,7 +2,7 @@
 
 [50 Shades of Fallout 4 Repacked](https://www.loverslab.com/topic/125199-50-shades-of-fallout-4/page/4/#comment-3592359)
 
-[AAF Spectators v1.3](https://www.loverslab.com/files/file/11703-aaf-spectators/)
+[AAF Spectators v1.4](https://www.loverslab.com/files/file/11703-aaf-spectators/)
 
 [AAF Violate Purgatory 1.2](https://www.loverslab.com/files/file/9736-bad-end-purgatory/)
 
@@ -90,11 +90,11 @@
 
 [AAF_SEU_V1.16](https://www.loverslab.com/files/file/7281-aaf-sex-em-up/)
 
+[SexAttributes2.7.3](https://www.loverslab.com/files/file/5436-aaf-sex-attributes-framework-272020/)
+
 [Raider Dismember Replacer Female](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
 [Raider Pet v1_4 Localized](https://www.loverslab.com/files/file/8238-raider-pet/)
-
-[SexAttributes2.7.3](https://www.loverslab.com/files/file/5436-aaf-sex-attributes-framework-272020/)
 
 [Release_BadEnd_v01_05](https://www.loverslab.com/files/file/8183-aaf-bad-end-animation-pack/)
 
@@ -175,3 +175,5 @@
 [849639123_SavageCabbagesAnimationPackV1.3.0](https://www.loverslab.com/files/file/5983-my-animation-pack-updated-150423/)
 
 [AAF_Violate_V1.60 Beta 5 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
+
+[Commonwealth Captives NPC Patch](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
