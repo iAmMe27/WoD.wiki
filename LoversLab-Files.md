@@ -14,7 +14,7 @@
 
 [bp70FO4sexanimations_2.8](https://www.loverslab.com/files/file/5205-aaf-bp70s-fallout-4-sex-anims-28-20-9-2021/)
 
-[CBBE Pubic Hair Overlays](https://www.loverslab.com/files/file/13777-cbbe-pubic-hair-overlays-for-looksmenu/)
+[SexHarassment1.18.3](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-6242023/)
 
 [CombatStripLite1.6.1](https://www.loverslab.com/files/file/5275-combat-strip-lite-6142022/)
 
@@ -25,6 +25,8 @@
 [CRX-1.10](https://www.loverslab.com/files/file/3432-crx-workshop-crosses/)
 
 [CumOverlays v1.4](https://www.loverslab.com/files/file/13256-cum-overlays-scripted-edition/)
+
+[ZeX-ZBG-1.3](https://www.loverslab.com/files/file/21350-zbg-zex-bodygen-looksmenu-morphs/)
 
 [Custom Moans v1.2](https://www.loverslab.com/files/file/10416-custom-moans/)
 
@@ -63,8 +65,6 @@
 [HellraiserFO4-LR](https://www.loverslab.com/files/file/16021-fallout-4-hellraiser-armor/)
 
 [Hospitality.0.0.2](https://www.loverslab.com/files/file/11360-aaf-hospitality/)
-
-[SexHarassment1.18.1](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-1032022/)
 
 [NativeSync_v1.1.0](https://www.loverslab.com/files/file/25277-aaf-nativesync/)
 
