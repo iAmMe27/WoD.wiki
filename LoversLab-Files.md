@@ -6,8 +6,6 @@
 
 [AAF Violate Purgatory 1.2](https://www.loverslab.com/files/file/9736-bad-end-purgatory/)
 
-[AAF_FamilyPlanningEnhanced_4.025](https://www.loverslab.com/files/file/16429-aaf-family-planning-enhanced-redux/)
-
 [AAF_VanillaKinkyCreatureAnimations_Themes_V210819.0](https://www.loverslab.com/files/file/7720-fo4-aaf-themes-vanillasexanimations-kinkyaggressive-and-creaturesexanimations/)
 
 [Better Living Through Cumistry v1.09](https://www.loverslab.com/files/file/20173-better-living-through-cumistry/)
@@ -65,6 +63,8 @@
 [HellraiserFO4-LR](https://www.loverslab.com/files/file/16021-fallout-4-hellraiser-armor/)
 
 [Hospitality.0.0.2](https://www.loverslab.com/files/file/11360-aaf-hospitality/)
+
+[Jinga's Closet 1 FG]("https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481")
 
 [NativeSync_v1.1.0](https://www.loverslab.com/files/file/25277-aaf-nativesync/)
 
@@ -136,7 +136,7 @@
 
 [WashOutThatCum_v1.2.0](https://www.loverslab.com/files/file/8338-wash-out-that-cum/)
 
-[Wasteland Dairy Framework v3.025a](https://www.loverslab.com/files/file/12471-wasteland-dairy-framework/)
+[CridowSkinV3_Shaved_FG](https://www.loverslab.com/files/file/21302-cridowskin-fusion-girl-patch/)
 
 [INVB_OverlayFramework v2.15b](https://www.loverslab.com/files/file/14263-random-overlay-framework/)
 
@@ -155,8 +155,6 @@
 [1918862772_SplashzonesNSFWTextureMashupAiO2.2](https://www.loverslab.com/files/file/19199-splashzones-nsfw-texture-replacer-mashup/)
 
 [Boston Devious Helper v0.3.21](https://www.loverslab.com/files/file/11699-boston-devious-helper-alpha/)
-
-[Boston Devious HelperNo_AWKCR](https://www.loverslab.com/topic/138017-boston-devious-helper-alpha/page/54/#comment-3546256)
 
 [MWOW Cleaning Mod v1.6.1_ESL](https://www.loverslab.com/files/file/21542-more-ways-of-washing/)
 
