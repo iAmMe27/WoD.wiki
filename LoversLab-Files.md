@@ -64,7 +64,7 @@
 
 [Hospitality.0.0.2](https://www.loverslab.com/files/file/11360-aaf-hospitality/)
 
-[Jinga's Closet 1 FG]("https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481")
+[Jinga's Closet 1 FG](https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481)
 
 [NativeSync_v1.1.0](https://www.loverslab.com/files/file/25277-aaf-nativesync/)
 
