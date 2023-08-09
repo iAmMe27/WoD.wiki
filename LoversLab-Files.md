@@ -64,7 +64,7 @@
 
 [Hospitality.0.0.2](https://www.loverslab.com/files/file/11360-aaf-hospitality/)
 
-[Jinga's Closet 1 FG](https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481)
+[Jinga's Closet 1 FG]("https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481")
 
 [NativeSync_v1.1.0](https://www.loverslab.com/files/file/25277-aaf-nativesync/)
 
@@ -74,7 +74,7 @@
 
 [lePiercings Fusion Girl 2.1.0](https://www.loverslab.com/files/file/9892-lordescobars-moddable-piercings-fusion-girl-cbbe-fixed/)
 
-[Lewd Talks - NoPoses](https://www.loverslab.com/files/file/18217-lewd-talks/)
+[AAF_SEU_V1.18](https://www.loverslab.com/files/file/7281-aaf-sex-em-up)
 
 [LewdMarks 1.4](https://www.loverslab.com/files/file/10235-lewdmarks-looksmenu-overlays/)
 
@@ -87,8 +87,6 @@
 [OCBPC-0.3-ZeX4](https://www.loverslab.com/files/file/18605-ocbpc-for-fallout-4/)
 
 [Perverted Perks. Idior Slut Compatible](https://www.loverslab.com/files/file/2516-perverted-perks/)
-
-[AAF_SEU_V1.16](https://www.loverslab.com/files/file/7281-aaf-sex-em-up/)
 
 [SexAttributes2.7.3](https://www.loverslab.com/files/file/5436-aaf-sex-attributes-framework-272020/)
 
@@ -138,8 +136,6 @@
 
 [CridowSkinV3_Shaved_FG](https://www.loverslab.com/files/file/21302-cridowskin-fusion-girl-patch/)
 
-[INVB_OverlayFramework v2.15b](https://www.loverslab.com/files/file/14263-random-overlay-framework/)
-
 [Commonwealth Captives v1.00](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
 
 [Whistle Sound Replacer](https://www.loverslab.com/files/file/11703-aaf-spectators/)
@@ -154,6 +150,8 @@
 
 [1918862772_SplashzonesNSFWTextureMashupAiO2.2](https://www.loverslab.com/files/file/19199-splashzones-nsfw-texture-replacer-mashup/)
 
+[INVB_OverlayFramework v2.15b](https://www.loverslab.com/files/file/14263-random-overlay-framework/)
+
 [Boston Devious Helper v0.3.21](https://www.loverslab.com/files/file/11699-boston-devious-helper-alpha/)
 
 [MWOW Cleaning Mod v1.6.1_ESL](https://www.loverslab.com/files/file/21542-more-ways-of-washing/)
@@ -164,7 +162,9 @@
 
 [AnimationsAddonsAndFixes10.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
-[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/)
+[CC Outfit Injector v1.15]("https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector")
+
+[Commonwealth Captives NPC Patch](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
 
 [1501125251_Devious_Devices_Fusion_Girl_BodySlide_Conversion_(HHS)_1.3.4](https://www.loverslab.com/topic/134646-devious-devices-fusion-girl-bodyslide-conversion-hhs%EF%BB%BF/?do=findComment&comment=3677125)
 
@@ -173,5 +173,3 @@
 [849639123_SavageCabbagesAnimationPackV1.3.0](https://www.loverslab.com/files/file/5983-my-animation-pack-updated-150423/)
 
 [AAF_Violate_V1.60 Beta 5 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
-
-[Commonwealth Captives NPC Patch](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
