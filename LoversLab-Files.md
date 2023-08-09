@@ -162,7 +162,7 @@
 
 [AnimationsAddonsAndFixes10.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
-[CC Outfit Injector v1.15]("https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector")
+[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector)
 
 [Commonwealth Captives NPC Patch](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
 
