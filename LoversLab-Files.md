@@ -66,8 +66,6 @@
 
 [Jinga's Closet 1 FG](https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481)
 
-[NativeSync_v1.1.0](https://www.loverslab.com/files/file/25277-aaf-nativesync/)
-
 [BraveAnims 1.3 fomod](https://www.loverslab.com/files/file/15429-braves-animations/)
 
 [KLPostersAdult_v_4_1](https://www.loverslab.com/files/file/9458-vault-tec-breeding-posters-adult-version/)
@@ -112,8 +110,6 @@
 
 [Sex Education 1.22](https://www.loverslab.com/files/file/17248-sex-education/)
 
-[Snapdragon Animations_v1.1.0](https://www.loverslab.com/files/file/20200-snapdragon-animations/)
-
 [Human Resources 11c](https://www.loverslab.com/files/file/15000-human-resources/)
 
 [Staged Leito plus_1.0.7_Fixed](https://www.loverslab.com/files/file/13458-staged-leito-plus-erection-fix/)
@@ -121,8 +117,6 @@
 [TattooAfterRape1.1.2](https://www.loverslab.com/files/file/11538-aaf-tattoo-after-rape-1182020/)
 
 [FO4 Leito Voicefix 1.1](https://www.loverslab.com/files/file/9898-fo4-animations-by-leito-voice-fix-for-ff-animations/)
-
-[The Will of Atom_v1.2.6](https://www.loverslab.com/files/file/19955-the-will-of-atom/)
 
 [TortureDevices 2.21](https://www.loverslab.com/files/file/3341-torturedevices/)
 
