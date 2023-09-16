@@ -166,4 +166,4 @@
 
 [849639123_SavageCabbagesAnimationPackV1.3.0](https://www.loverslab.com/files/file/5983-my-animation-pack-updated-150423/)
 
-[AAF_Violate_V1.60 Beta 5 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
+[AAF_Violate_V1.60 Beta 6 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
