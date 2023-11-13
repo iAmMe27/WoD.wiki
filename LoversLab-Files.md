@@ -176,6 +176,6 @@
 
 [Engine (Lesbian) XML Patch (0.5)](https://www.loverslab.com/files/file/28163-vioxsis-strap-on-zex-bones-fixed-engine-lesbian-xml-patch-82923/)
 
-[SC Staged Ungendered Gangbang Fix by EgoBallistic v1.1]("https://www.loverslab.com/topic/105378-aaf-violate/?do=findComment&comment=4125244")
+[SC Staged Ungendered Gangbang Fix by EgoBallistic v1.1](https://www.loverslab.com/topic/105378-aaf-violate/?do=findComment&comment=4125244)
 
 [SAM Enhanced Animations 1.3.4](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
