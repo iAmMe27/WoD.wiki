@@ -12,8 +12,6 @@
 
 [bp70FO4sexanimations_2.8](https://www.loverslab.com/files/file/5205-aaf-bp70s-fallout-4-sex-anims-28-20-9-2021/)
 
-[SexHarassment1.18.3](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-6242023/)
-
 [CombatStripLite1.6.1](https://www.loverslab.com/files/file/5275-combat-strip-lite-6142022/)
 
 [Craftable Bad End Furniture 1.0](https://www.loverslab.com/files/file/10284-craftable-bad-end-animation-pack-furniture/)
@@ -32,7 +30,7 @@
 
 [DangerousNights_V_0_38](https://www.loverslab.com/files/file/12719-aaf-dangerous-nights/)
 
-[DanksMags](https://www.loverslab.com/files/file/13262-danks-magazine-replacer/)
+[DanksMagsV2](https://www.loverslab.com/files/file/13262-danks-magazine-replacer/)
 
 [dcc-potc-v112-slot57](https://www.loverslab.com/files/file/2664-plugs-of-the-commonwealth/)
 
@@ -45,6 +43,8 @@
 [Devious Devices Face Morphs 0.2](https://www.loverslab.com/files/file/10799-face-morphs-for-devious-devices-gags/)
 
 [Devious Devices Slave Heels Fusion Girl 1.6](https://www.loverslab.com/files/file/14521-devious-devices-slave-heels-cbbe-fusion-girl/)
+
+[AAF_SEU_V1.19](https://www.loverslab.com/files/file/7281-aaf-sex-em-up)
 
 [RealHandcuffs.0.4.16](https://www.loverslab.com/files/file/8485-real-handcuffs/)
 
@@ -64,7 +64,7 @@
 
 [Hospitality.0.0.2](https://www.loverslab.com/files/file/11360-aaf-hospitality/)
 
-[Jinga's Closet 1 FG](https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481)
+[Jinga's Closet 1 FG]("https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481")
 
 [BraveAnims 1.3 fomod](https://www.loverslab.com/files/file/15429-braves-animations/)
 
@@ -72,13 +72,13 @@
 
 [lePiercings Fusion Girl 2.1.0](https://www.loverslab.com/files/file/9892-lordescobars-moddable-piercings-fusion-girl-cbbe-fixed/)
 
-[AAF_SEU_V1.18](https://www.loverslab.com/files/file/7281-aaf-sex-em-up)
-
 [LewdMarks 1.4](https://www.loverslab.com/files/file/10235-lewdmarks-looksmenu-overlays/)
 
 [DD Bench Unlock 1.07](https://www.loverslab.com/files/file/17448-dd-armorbench-unlocker/)
 
 [Mutated Lust v1.4](https://www.loverslab.com/files/file/6114-mutated-lust-012923/)
+
+[MWoW Cleaning Mod 2.0](https://www.loverslab.com/files/file/21542-more-ways-of-washing/)
 
 [CaptiveTattoos3.3](https://www.loverslab.com/files/file/10004-captive-tattoos-looksmenu-overlays-facial-tattoos-males-females/)
 
@@ -110,6 +110,14 @@
 
 [Sex Education 1.22](https://www.loverslab.com/files/file/17248-sex-education/)
 
+[New_strap-on_FG]("https://www.loverslab.com/topic/105378-aaf-violate/?do=findComment&comment=4125244#1")
+
+[SexHarassment1.19.3](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-11102023/)
+
+[AAF_Violate_V1.60 Beta 7 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
+
+[SAM Enhanced Animations for SC 1.3.0](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/#1)
+
 [Human Resources 11c](https://www.loverslab.com/files/file/15000-human-resources/)
 
 [Staged Leito plus_1.0.7_Fixed](https://www.loverslab.com/files/file/13458-staged-leito-plus-erection-fix/)
@@ -130,8 +138,6 @@
 
 [CridowSkinV3_Shaved_FG](https://www.loverslab.com/files/file/21302-cridowskin-fusion-girl-patch/)
 
-[Commonwealth Captives v1.00](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
-
 [Whistle Sound Replacer](https://www.loverslab.com/files/file/11703-aaf-spectators/)
 
 [ZaZOut4 V0.0.3.3](https://www.loverslab.com/files/file/18697-zazout4-repack/)
@@ -148,13 +154,13 @@
 
 [Boston Devious Helper v0.3.21](https://www.loverslab.com/files/file/11699-boston-devious-helper-alpha/)
 
-[MWOW Cleaning Mod v1.6.1_ESL](https://www.loverslab.com/files/file/21542-more-ways-of-washing/)
+[AnimationsAddonsAndFixes11.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
 [Strapon dick viodoe servitron 4.2](https://www.loverslab.com/files/file/10654-strap-onviodoedick-for-femaleservitron/)
 
 [Rainmaker animations 1.0](https://www.loverslab.com/files/file/18902-rain-maker-animations/)
 
-[AnimationsAddonsAndFixes10.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
+[Vioxsis_ZeX Bones (FOMOD) (2.0)](https://www.loverslab.com/files/file/28163-vioxsis-strap-on-zex-bones-fixed-engine-lesbian-xml-patch-82923/?)
 
 [CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector)
 
@@ -166,4 +172,10 @@
 
 [849639123_SavageCabbagesAnimationPackV1.3.0](https://www.loverslab.com/files/file/5983-my-animation-pack-updated-150423/)
 
-[AAF_Violate_V1.60 Beta 7 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
+[Commonwealth Captives v1.00](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
+
+[Engine (Lesbian) XML Patch (0.5)](https://www.loverslab.com/files/file/28163-vioxsis-strap-on-zex-bones-fixed-engine-lesbian-xml-patch-82923/)
+
+[SC Staged Ungendered Gangbang Fix by EgoBallistic v1.1]("https://www.loverslab.com/topic/105378-aaf-violate/?do=findComment&comment=4125244")
+
+[SAM Enhanced Animations 1.3.4](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
