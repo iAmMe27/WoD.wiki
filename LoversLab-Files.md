@@ -38,7 +38,7 @@
 
 [CaptiveTattoos3.3](https://www.loverslab.com/files/file/10004-captive-tattoos-looksmenu-overlays-facial-tattoos-males-females/)
 
-[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector//r/nprompt=CC Outfit Injector v1.15.zip/r/nremoved=false/r/n)
+[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector)
 
 [CombatStripLite1.6.1](https://www.loverslab.com/files/file/5275-combat-strip-lite-6142022/)
 
