@@ -38,11 +38,11 @@
 
 [CaptiveTattoos3.3](https://www.loverslab.com/files/file/10004-captive-tattoos-looksmenu-overlays-facial-tattoos-males-females/)
 
-[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector)
+[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/)
 
 [CombatStripLite1.6.1](https://www.loverslab.com/files/file/5275-combat-strip-lite-6142022/)
 
-[Commonwealth Captives NPC Patch](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
+[Commonwealth Captives NPC Patch 1.0.6](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
 
 [Commonwealth Captives v1.00](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
 
@@ -78,7 +78,7 @@
 
 [Devious Devices Slave Heels Fusion Girl 1.6](https://www.loverslab.com/files/file/14521-devious-devices-slave-heels-cbbe-fusion-girl/)
 
-[Engine (Lesbian) XML Patch (0.5)](https://www.loverslab.com/files/file/28163-vioxsis-strap-on-zex-bones-fixed-engine-lesbian-xml-patch-82923/)
+[Engine (Lesbian) XML Patch (1.1)](https://www.loverslab.com/files/file/28163-vioxsis-strap-ons-zex-bones-fixed-engine-lesbian-xml-patch-010924/)
 
 [FARELLE_ANIM_MOD_DEV_0.1.2](https://www.loverslab.com/files/file/6335-farelle-animations-for-aaf-football-lovers-update-alpha/)
 
@@ -102,6 +102,8 @@
 
 [KLPostersAdult_v_4_1](https://www.loverslab.com/files/file/9458-vault-tec-breeding-posters-adult-version/)
 
+[KL_KT_Add-On - Vault Pin-Up Series SFW_1_0_1](https://www.loverslab.com/files/file/29001-kl-ketaros-addon-vault-tec-pinup-cards-barelysfw/)
+
 [lePiercings Fusion Girl 2.1.0](https://www.loverslab.com/files/file/9892-lordescobars-moddable-piercings-fusion-girl-cbbe-fixed/)
 
 [LewdMarks 1.4](https://www.loverslab.com/files/file/10235-lewdmarks-looksmenu-overlays/)
@@ -117,6 +119,8 @@
 [OCBPC-0.3-ZeX4](https://www.loverslab.com/files/file/18605-ocbpc-for-fallout-4/)
 
 [Perverted Perks. Idior Slut Compatible](https://www.loverslab.com/files/file/2516-perverted-perks/)
+
+[Porcoverlays_esl_02a](https://www.loverslab.com/files/file/28232-porcupines-skin-overlays/)
 
 [Raider Dismember Replacer Female](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
@@ -154,6 +158,8 @@
 
 [SexHarassment1.19.4](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-11102023/)
 
+[SkimpyArmorKeywordResource1.1.2](https://www.loverslab.com/files/file/26435-skimpy-armor-keyword-resource-4132023/)
+
 [Staged Leito plus_1.0.7_Fixed](https://www.loverslab.com/files/file/13458-staged-leito-plus-erection-fix/)
 
 [Strapon dick viodoe servitron 4.2](https://www.loverslab.com/files/file/10654-strap-onviodoedick-for-femaleservitron/)
@@ -168,13 +174,11 @@
 
 [Vioxsis' Strap-On's of Fallout 4](https://www.loverslab.com/files/file/11729-vioxsis-strap-ons-of-fallout-4/)
 
-[Vioxsis_ZeX Bones (FOMOD) (2.0)](https://www.loverslab.com/files/file/28163-vioxsis-strap-on-zex-bones-fixed-engine-lesbian-xml-patch-82923/?)
+[Vioxsis_ZeX Bones (3.0)](https://www.loverslab.com/files/file/28163-vioxsis-strap-ons-zex-bones-fixed-engine-lesbian-xml-patch-010924/)
 
 [WashOutThatCum_v1.2.0](https://www.loverslab.com/files/file/8338-wash-out-that-cum/)
 
 [Whistle Sound Replacer](https://www.loverslab.com/files/file/11703-aaf-spectators/)
-
-[ZaZOut4 V0.0.3.3(1)](https://www.loverslab.com/files/file/18697-zazout4-repack/)
 
 [ZaZOut4 V0.0.3.3](https://www.loverslab.com/files/file/18697-zazout4-repack/)
 
