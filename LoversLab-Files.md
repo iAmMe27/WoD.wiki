@@ -44,7 +44,7 @@
 
 [Commonwealth Captives NPC Patch 1.0.6](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
 
-[Commonwealth Captives v1.00](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
+[Commonwealth Captives v1.11](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
 
 [Craftable Bad End Furniture 1.0](https://www.loverslab.com/files/file/10284-craftable-bad-end-animation-pack-furniture/)
 
@@ -52,7 +52,7 @@
 
 [CridowSkinV3_Shaved_FG](https://www.loverslab.com/files/file/21302-cridowskin-fusion-girl-patch/)
 
-[CRX-1.10](https://www.loverslab.com/files/file/3432-crx-workshop-crosses/)
+[CRX-2.1beta](https://www.loverslab.com/files/file/3432-crx-workshop-crosses/)
 
 [CumOverlays v1.4](https://www.loverslab.com/files/file/13256-cum-overlays-scripted-edition/)
 
@@ -78,7 +78,7 @@
 
 [Devious Devices Slave Heels Fusion Girl 1.6](https://www.loverslab.com/files/file/14521-devious-devices-slave-heels-cbbe-fusion-girl/)
 
-[Engine (Lesbian) XML Patch (1.1)](https://www.loverslab.com/files/file/28163-vioxsis-strap-ons-zex-bones-fixed-engine-lesbian-xml-patch-010924/)
+[ENGINE XML Patch (2.0)](https://www.loverslab.com/files/file/28163-vioxsis-strap-ons-zex-bones-fixed-engine-lesbian-xml-patch-010924/#)
 
 [FARELLE_ANIM_MOD_DEV_0.1.2](https://www.loverslab.com/files/file/6335-farelle-animations-for-aaf-football-lovers-update-alpha/)
 
@@ -121,6 +121,8 @@
 [Perverted Perks. Idior Slut Compatible](https://www.loverslab.com/files/file/2516-perverted-perks/)
 
 [Porcoverlays_esl_02a](https://www.loverslab.com/files/file/28232-porcupines-skin-overlays/)
+
+[PorcPubes_Esl_02a](https://www.loverslab.com/files/file/28178-porcupines-pubichairs/)
 
 [Raider Dismember Replacer Female](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
@@ -174,12 +176,13 @@
 
 [Vioxsis' Strap-On's of Fallout 4](https://www.loverslab.com/files/file/11729-vioxsis-strap-ons-of-fallout-4/)
 
-[Vioxsis_ZeX Bones (3.0)](https://www.loverslab.com/files/file/28163-vioxsis-strap-ons-zex-bones-fixed-engine-lesbian-xml-patch-010924/)
+[Vioxsis_Strap-Ons (ZeX Bones Fixed) (4.0)](https://www.loverslab.com/files/file/28163-vioxsis-strap-ons-zex-bones-fixed-engine-lesbian-xml-patch-010924/)
 
 [WashOutThatCum_v1.2.0](https://www.loverslab.com/files/file/8338-wash-out-that-cum/)
 
-[Whistle Sound Replacer](https://www.loverslab.com/files/file/11703-aaf-spectators/)
+[Whistle Sound Replacer](https://www.loverslab.com/files/file/11703-aaf-spectators/#)
 
 [ZaZOut4 V0.0.3.3](https://www.loverslab.com/files/file/18697-zazout4-repack/)
 
 [ZeX-ZBG-1.3](https://www.loverslab.com/files/file/21350-zbg-zex-bodygen-looksmenu-morphs/)
+
