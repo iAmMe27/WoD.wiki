@@ -1,7 +1,5 @@
 [1387286231_UAPv2.6.64-1](https://www.loverslab.com/files/file/11033-uap-ultimate-aaf-patch/)
 
-[1501125251_Devious_Devices_Fusion_Girl_BodySlide_Conversion_(HHS)_1.3.4](https://www.loverslab.com/topic/134646-devious-devices-fusion-girl-bodyslide-conversion-hhs´╗┐/?do=findComment&comment=3677125)
-
 [1918862772_SplashzonesNSFWTextureMashupAiO2.2](https://www.loverslab.com/files/file/19199-splashzones-nsfw-texture-replacer-mashup/)
 
 [431480874_ClassicalRadioReplacer-Club-StripclubVersion](https://www.loverslab.com/files/file/20109-classical-radio-replacer-for-clubsstrip-clubs/)
@@ -22,15 +20,13 @@
 
 [AAF_VanillaKinkyCreatureAnimations_Themes_V210819.0](https://www.loverslab.com/files/file/7720-fo4-aaf-themes-vanillasexanimations-kinkyaggressive-and-creaturesexanimations/)
 
-[AAF_Violate_V1.60 Beta 7 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
+[AAF_Violate_V1.60 FOMOD](https://www.loverslab.com/files/file/6657-aaf-violate/)
 
 [Alex Stripper Pole 3.2 B](https://www.loverslab.com/files/file/15341-stripper-pole/)
 
 [AnimationsAddonsAndFixes11.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
 [Better Living Through Cumistry v1.09](https://www.loverslab.com/files/file/20173-better-living-through-cumistry/)
-
-[Boston Devious Helper v0.3.21](https://www.loverslab.com/files/file/11699-boston-devious-helper-alpha/)
 
 [bp70FO4sexanimations_2.8](https://www.loverslab.com/files/file/5205-aaf-bp70s-fallout-4-sex-anims-28-20-9-2021/)
 
@@ -66,18 +62,6 @@
 
 [dcc-potc-v112-slot57](https://www.loverslab.com/files/file/2664-plugs-of-the-commonwealth/)
 
-[DD Bench Unlock 1.07](https://www.loverslab.com/files/file/17448-dd-armorbench-unlocker/)
-
-[DD_LegAnimOverride](https://www.loverslab.com/files/file/11855-dd-walking-anim-replacer/)
-
-[Devious Devices 2.0](https://www.loverslab.com/files/file/3796-devious-devices/)
-
-[Devious Devices Blindfold Effect Remover v1.0.0](https://www.loverslab.com/files/file/11136-devious-devices-blindfold-effect-remover/)
-
-[Devious Devices Face Morphs 0.2](https://www.loverslab.com/files/file/10799-face-morphs-for-devious-devices-gags/)
-
-[Devious Devices Slave Heels Fusion Girl 1.6](https://www.loverslab.com/files/file/14521-devious-devices-slave-heels-cbbe-fusion-girl/)
-
 [ENGINE XML Patch (2.0)](https://www.loverslab.com/files/file/28163-vioxsis-strap-ons-zex-bones-fixed-engine-lesbian-xml-patch-010924/#)
 
 [FARELLE_ANIM_MOD_DEV_0.1.2](https://www.loverslab.com/files/file/6335-farelle-animations-for-aaf-football-lovers-update-alpha/)
@@ -103,6 +87,8 @@
 [KLPostersAdult_v_4_1](https://www.loverslab.com/files/file/9458-vault-tec-breeding-posters-adult-version/)
 
 [KL_KT_Add-On - Vault Pin-Up Series SFW_1_0_1](https://www.loverslab.com/files/file/29001-kl-ketaros-addon-vault-tec-pinup-cards-barelysfw/)
+
+[Kziitd Fetish Toolset 1.0 Beta 1](https://www.loverslab.com/files/file/32791-kft-kziitd-fetish-toolset/)
 
 [lePiercings Fusion Girl 2.1.0](https://www.loverslab.com/files/file/9892-lordescobars-moddable-piercings-fusion-girl-cbbe-fixed/)
 
@@ -141,8 +127,6 @@
 [Release_NSFWsoundpack_03_01](https://www.loverslab.com/files/file/7748-nsfw-sound-pack/)
 
 [Render Tattoos](https://www.loverslab.com/files/file/14709-render-tattoos-looksmenu-overlays/)
-
-[Rogg DD Items Manager v1.0.3](https://www.loverslab.com/files/file/5259-roggvirs-dd-items-manager/)
 
 [Rogg No-Strip Items Manager v1.0.1](https://www.loverslab.com/files/file/5258-roggvirs-no-strip-items-manager/)
 
