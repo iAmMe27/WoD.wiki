@@ -14,7 +14,7 @@
 
 [AAF-Creature-Resources v1.1.6-1](https://www.loverslab.com/files/file/9465-aaf-creature-resources/)
 
-[AAF_AutonomyEnhanced_v2.800](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
+[AAF_AutonomyEnhanced_v3.000b](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
 
 [AAF_SEU_V1.19](https://www.loverslab.com/files/file/7281-aaf-sex-em-up)
 
@@ -34,13 +34,13 @@
 
 [CaptiveTattoos3.3](https://www.loverslab.com/files/file/10004-captive-tattoos-looksmenu-overlays-facial-tattoos-males-females/)
 
-[CC Outfit Injector v1.15](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/)
+[CC Outfit Injector v1.16](https://www.loverslab.com/files/file/19121-commonwealth-captives-outfit-injector/)
 
 [CombatStripLite1.6.1](https://www.loverslab.com/files/file/5275-combat-strip-lite-6142022/)
 
 [Commonwealth Captives NPC Patch 1.0.6](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
 
-[Commonwealth Captives v1.11](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
+[Commonwealth Captives v1.12](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
 
 [Craftable Bad End Furniture 1.0](https://www.loverslab.com/files/file/10284-craftable-bad-end-animation-pack-furniture/)
 
@@ -112,11 +112,9 @@
 
 [Raider Dismember Replacer Female](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
-[Raider Pet v1_4 Localized](https://www.loverslab.com/files/file/8238-raider-pet/)
-
 [Rainmaker animations 1.0](https://www.loverslab.com/files/file/18902-rain-maker-animations/)
 
-[RealHandcuffs.0.4.16](https://www.loverslab.com/files/file/8485-real-handcuffs/)
+[RealHandcuffs.0.4.17](https://www.loverslab.com/files/file/8485-real-handcuffs/)
 
 [Release_BadEnd_v01_05](https://www.loverslab.com/files/file/8183-aaf-bad-end-animation-pack/)
 
