@@ -46,8 +46,6 @@
 
 [Crazy_Animations (Mod Manager Gun Version) - 3-11-17](https://www.loverslab.com/files/file/3288-crazy6987-sex-animation/)
 
-[CridowSkinV3_Shaved_FG](https://www.loverslab.com/files/file/21302-cridowskin-fusion-girl-patch/)
-
 [CRX-2.1beta](https://www.loverslab.com/files/file/3432-crx-workshop-crosses/)
 
 [CumOverlays v1.4](https://www.loverslab.com/files/file/13256-cum-overlays-scripted-edition/)
@@ -88,7 +86,7 @@
 
 [KL_KT_Add-On - Vault Pin-Up Series SFW_1_0_1](https://www.loverslab.com/files/file/29001-kl-ketaros-addon-vault-tec-pinup-cards-barelysfw/)
 
-[Kziitd Fetish Toolset 1.0 Beta 2.1](https://www.loverslab.com/files/file/32791-kft-kziitd-fetish-toolset/)
+[Kziitd Fetish Toolset 1.0 Beta 2.2](https://www.loverslab.com/files/file/32791-kft-kziitd-fetish-toolset/)
 
 [lePiercings Fusion Girl 2.1.0](https://www.loverslab.com/files/file/9892-lordescobars-moddable-piercings-fusion-girl-cbbe-fixed/)
 
@@ -169,3 +167,5 @@
 [ZaZOut4 V0.0.3.3](https://www.loverslab.com/files/file/18697-zazout4-repack/)
 
 [ZeX-ZBG-1.3](https://www.loverslab.com/files/file/21350-zbg-zex-bodygen-looksmenu-morphs/)
+
+[ZGCHairpack.1.1.0](https://www.loverslab.com/files/file/7877-zgc-hairpack/)
