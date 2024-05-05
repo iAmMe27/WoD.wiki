@@ -86,8 +86,6 @@
 
 [KL_KT_Add-On - Vault Pin-Up Series SFW_1_0_1](https://www.loverslab.com/files/file/29001-kl-ketaros-addon-vault-tec-pinup-cards-barelysfw/)
 
-[Kziitd Fetish Toolset 1.0 Beta 2.2](https://www.loverslab.com/files/file/32791-kft-kziitd-fetish-toolset/)
-
 [lePiercings Fusion Girl 2.1.0](https://www.loverslab.com/files/file/9892-lordescobars-moddable-piercings-fusion-girl-cbbe-fixed/)
 
 [LewdMarks 1.4](https://www.loverslab.com/files/file/10235-lewdmarks-looksmenu-overlays/)
