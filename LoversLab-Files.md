@@ -86,6 +86,12 @@
 
 [KL_KT_Add-On - Vault Pin-Up Series SFW_1_0_1](https://www.loverslab.com/files/file/29001-kl-ketaros-addon-vault-tec-pinup-cards-barelysfw/)
 
+[Kziitd Fetish Toolset 1.0 Beta 2.3](https://www.loverslab.com/files/file/32791-kft-kziitd-fetish-toolset/)
+
+[KziitdFusionGirlSkin_130_ALL](https://www.loverslab.com/files/file/16973-fusion-girls-non-realistic-skin/)
+
+[KziitdFusionGirlSkin_140_ALL](https://www.loverslab.com/files/file/16973-fusion-girls-non-realistic-skin/)
+
 [lePiercings Fusion Girl 2.1.0](https://www.loverslab.com/files/file/9892-lordescobars-moddable-piercings-fusion-girl-cbbe-fixed/)
 
 [LewdMarks 1.4](https://www.loverslab.com/files/file/10235-lewdmarks-looksmenu-overlays/)
@@ -126,9 +132,9 @@
 
 [RSE_II_Resources_ESM (v1.0)](https://www.loverslab.com/files/file/9023-aaf-rse-ii-framework-resources-esm-011020/)
 
-[RZF4S_1_85](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf-feb2024/)
+[RZF4S_2_00](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
 
-[SAM Enhanced Animations 1.4.0](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/#)
+[SAM Enhanced Animations 1.4.1](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
 
 [SAM Enhanced Animations for SC 1.3.0](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/#1)
 
@@ -163,7 +169,5 @@
 [Whistle Sound Replacer](https://www.loverslab.com/files/file/11703-aaf-spectators/#)
 
 [ZaZOut4 V0.0.3.3](https://www.loverslab.com/files/file/18697-zazout4-repack/)
-
-[ZeX-ZBG-1.3](https://www.loverslab.com/files/file/21350-zbg-zex-bodygen-looksmenu-morphs/)
 
 [ZGCHairpack.1.1.0](https://www.loverslab.com/files/file/7877-zgc-hairpack/)
