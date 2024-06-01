@@ -14,7 +14,7 @@
 
 [AAF-Creature-Resources v1.1.6-1](https://www.loverslab.com/files/file/9465-aaf-creature-resources/)
 
-[AAF_AutonomyEnhanced_v3.000b](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
+[AAF_AutonomyEnhanced_v3.000c](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
 
 [AAF_SEU_V1.19](https://www.loverslab.com/files/file/7281-aaf-sex-em-up)
 
