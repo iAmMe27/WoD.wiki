@@ -14,7 +14,7 @@
 
 [AAF-Creature-Resources v1.1.6-1](https://www.loverslab.com/files/file/9465-aaf-creature-resources/)
 
-[AAF_AutonomyEnhanced_v3.000c](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
+[AAF_AutonomyEnhanced_v3.000c_beta](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
 
 [AAF_SEU_V1.19](https://www.loverslab.com/files/file/7281-aaf-sex-em-up)
 
@@ -46,6 +46,8 @@
 
 [Crazy_Animations (Mod Manager Gun Version) - 3-11-17](https://www.loverslab.com/files/file/3288-crazy6987-sex-animation/)
 
+[Crazy_Animations (Rug Version) - v2.7](https://www.loverslab.com/files/file/3288-crazy6987-sex-animation/)
+
 [CRX-2.1beta](https://www.loverslab.com/files/file/3432-crx-workshop-crosses/)
 
 [CumOverlays v1.4](https://www.loverslab.com/files/file/13256-cum-overlays-scripted-edition/)
@@ -70,6 +72,8 @@
 
 [Four-Play Animations by Crazy 1.3](https://www.loverslab.com/files/file/3987-four-play-animations-by-crazy6987/)
 
+[FPSH_KFT 0.2](https://www.loverslab.com/files/file/33713-sexual-harassment-unofficial-kft-patch/)
+
 [HARDSHIP_1.5.9K](https://www.loverslab.com/files/file/10387-aaf-hardship-beggar-whore/)
 
 [HellraiserFO4-LR](https://www.loverslab.com/files/file/16021-fallout-4-hellraiser-armor/)
@@ -86,7 +90,7 @@
 
 [KL_KT_Add-On - Vault Pin-Up Series SFW_1_0_1](https://www.loverslab.com/files/file/29001-kl-ketaros-addon-vault-tec-pinup-cards-barelysfw/)
 
-[Kziitd Fetish Toolset 1.0 Beta 2.3](https://www.loverslab.com/files/file/32791-kft-kziitd-fetish-toolset/)
+[Kziitd Fetish Toolset 1.0 Beta 2.4](https://www.loverslab.com/files/file/32791-kft-kziitd-fetish-toolset/)
 
 [KziitdFusionGirlSkin_130_ALL](https://www.loverslab.com/files/file/16973-fusion-girls-non-realistic-skin/)
 
@@ -155,6 +159,8 @@
 [TattooAfterRape1.1.2](https://www.loverslab.com/files/file/11538-aaf-tattoo-after-rape-1182020/)
 
 [TortureDevices 2.21](https://www.loverslab.com/files/file/3341-torturedevices/)
+
+[UpToNoGood](https://www.loverslab.com/files/file/32445-up-to-no-good/)
 
 [Vadermania[AAF]](https://www.loverslab.com/files/file/6359-vadermania-aaf-animations/)
 
