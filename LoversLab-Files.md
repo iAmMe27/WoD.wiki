@@ -14,7 +14,7 @@
 
 [AAF-Creature-Resources v1.1.6-1](https://www.loverslab.com/files/file/9465-aaf-creature-resources/)
 
-[AAF_AutonomyEnhanced_v3.000c_beta](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
+[AAF_AutonomyEnhanced_v3.305beta](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
 
 [AAF_SEU_V1.19](https://www.loverslab.com/files/file/7281-aaf-sex-em-up)
 
@@ -48,7 +48,7 @@
 
 [Crazy_Animations (Rug Version) - v2.7](https://www.loverslab.com/files/file/3288-crazy6987-sex-animation/)
 
-[CRX-2.1beta](https://www.loverslab.com/files/file/3432-crx-workshop-crosses/)
+[CRX-2.2stable](https://www.loverslab.com/files/file/3432-crx-workshop-crosses/)
 
 [CumOverlays v1.4](https://www.loverslab.com/files/file/13256-cum-overlays-scripted-edition/)
 
@@ -71,8 +71,6 @@
 [FO4_AnimationsByLeito_v2.1b](https://www.loverslab.com/files/file/3937-aaf-fo4-animations-by-leito-210905/)
 
 [Four-Play Animations by Crazy 1.3](https://www.loverslab.com/files/file/3987-four-play-animations-by-crazy6987/)
-
-[FPSH_KFT 0.2](https://www.loverslab.com/files/file/33713-sexual-harassment-unofficial-kft-patch/)
 
 [HARDSHIP_1.5.9K](https://www.loverslab.com/files/file/10387-aaf-hardship-beggar-whore/)
 
@@ -136,7 +134,7 @@
 
 [RSE_II_Resources_ESM (v1.0)](https://www.loverslab.com/files/file/9023-aaf-rse-ii-framework-resources-esm-011020/)
 
-[RZF4S_2_00](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
+[RZF4S_2_10](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
 
 [SAM Enhanced Animations 1.4.1](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
 
@@ -146,9 +144,9 @@
 
 [Sex Education 1.22](https://www.loverslab.com/files/file/17248-sex-education/)
 
-[SexAttributes2.7.3](https://www.loverslab.com/files/file/5436-aaf-sex-attributes-framework-272020/)
+[SexAttributes2.8.0](https://www.loverslab.com/files/file/5436-aaf-sex-attributes-framework-272020/)
 
-[SexHarassment1.19.4](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-11102023/)
+[SexHarassment1.20.2](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-11102023/)
 
 [SkimpyArmorKeywordResource1.1.2](https://www.loverslab.com/files/file/26435-skimpy-armor-keyword-resource-4132023/)
 
