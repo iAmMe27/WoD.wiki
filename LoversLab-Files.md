@@ -146,7 +146,7 @@
 
 [SexAttributes2.8.0](https://www.loverslab.com/files/file/5436-aaf-sex-attributes-framework-272020/)
 
-[SexHarassment1.20.2](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-11102023/)
+[SexHarassment1.20.3](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-11102023/)
 
 [SkimpyArmorKeywordResource1.1.2](https://www.loverslab.com/files/file/26435-skimpy-armor-keyword-resource-4132023/)
 
