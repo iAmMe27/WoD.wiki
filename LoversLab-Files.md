@@ -134,7 +134,7 @@
 
 [RSE_II_Resources_ESM (v1.0)](https://www.loverslab.com/files/file/9023-aaf-rse-ii-framework-resources-esm-011020/)
 
-[RZF4S_2_10](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
+[RZF4S_2_31_(soundFix)](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
 
 [SAM Enhanced Animations 1.4.1](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
 
@@ -158,7 +158,7 @@
 
 [TortureDevices 2.21](https://www.loverslab.com/files/file/3341-torturedevices/)
 
-[UpToNoGood](https://www.loverslab.com/files/file/32445-up-to-no-good/)
+[UpToNoGood_2](https://www.loverslab.com/files/file/32445-up-to-no-good/)
 
 [Vadermania[AAF]](https://www.loverslab.com/files/file/6359-vadermania-aaf-animations/)
 
