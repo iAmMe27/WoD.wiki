@@ -24,6 +24,8 @@
 
 [Alex Stripper Pole 3.2 B](https://www.loverslab.com/files/file/15341-stripper-pole/)
 
+[AllThingsNatural_4](https://www.loverslab.com/files/file/36675-all-things-natural/)
+
 [AnimationsAddonsAndFixes11.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
 [Better Living Through Cumistry v1.09](https://www.loverslab.com/files/file/20173-better-living-through-cumistry/)
@@ -110,6 +112,8 @@
 
 [Perverted Perks. Idior Slut Compatible](https://www.loverslab.com/files/file/2516-perverted-perks/)
 
+[Picsel_Comics](https://www.loverslab.com/files/file/31724-picsels-standalone-custom-magazines/)
+
 [Porcoverlays_esl_02a](https://www.loverslab.com/files/file/28232-porcupines-skin-overlays/)
 
 [PorcPubes_Esl_02a](https://www.loverslab.com/files/file/28178-porcupines-pubichairs/)
@@ -134,7 +138,7 @@
 
 [RSE_II_Resources_ESM (v1.0)](https://www.loverslab.com/files/file/9023-aaf-rse-ii-framework-resources-esm-011020/)
 
-[RZF4S_2_31_(soundFix)](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
+[RZF4S_2_50](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
 
 [SAM Enhanced Animations 1.4.1](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
 
