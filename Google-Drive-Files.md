@@ -1,7 +1,5 @@
-[FusionGirl-0223](https://drive.google.com/file/d/17risPk85w0kQcdNicacpE8krW8tKF3sM/view)
+[Black Desert Online Hairs](https://drive.google.com/file/d/1J3Ow4zL-Gg0Nss-mwPc4ZzBcZn3kGTsn)
 
-[BT3-Jan2023-R1](https://drive.google.com/file/d/1MF-RxZgrO0GFf3-_zUxB-0gAR2H1oFoW/view)
+[FusionGirl-0223](https://drive.google.com/uc?id=17risPk85w0kQcdNicacpE8krW8tKF3sM&export=download)
 
-[Q.C.A Menu(Quick Change Armor).Beta.v0.5.Main.Data](https://drive.google.com/file/d/1iXCe3AyNEGp_OeP0bgsp2U59mwlJ9i9N/view)
-
-[Immersive Cube Maps-35133-1-1-1540945625](https://drive.google.com/file/d/1VTi8QCFq7GUfoUGUeDkEiwPSJtsRw_88/view)
+[Q.C.A Menu(Quick Change Armor).Beta.v0.5.Main.Data](https://drive.google.com/uc?id=1iXCe3AyNEGp_OeP0bgsp2U59mwlJ9i9N&export=download)
