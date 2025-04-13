@@ -76,7 +76,6 @@
 
 [FARELLE_ANIM_MOD_DEV_0.1.2](https://www.loverslab.com/files/file/6335-farelle-animations-for-aaf-football-lovers-update-alpha/)
 
-error with file FIS - Modern Age Icons Addon-66093-1-2-1HF-1690222011.zip.meta
 [FO4 Leito Voicefix 1.1](https://www.loverslab.com/files/file/9898-fo4-animations-by-leito-voice-fix-for-ff-animations/)
 
 [FO4_AnimationsByLeito_v2.1b](https://www.loverslab.com/files/file/3937-aaf-fo4-animations-by-leito-210905/)
