@@ -48,7 +48,7 @@
 
 [CombatStripLite1.6.1](https://www.loverslab.com/files/file/5275-combat-strip-lite-6142022/)
 
-[Commonwealth Captives NPC Patch 1.0.6](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
+[Commonwealth Captives NPC Patch 1.0.7](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
 
 [Commonwealth Captives v1.12](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
 
