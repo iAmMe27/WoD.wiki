@@ -152,7 +152,7 @@
 
 [RSE_II_Resources_ESM (v1.0)](https://www.loverslab.com/files/file/9023-aaf-rse-ii-framework-resources-esm-011020/)
 
-[RZF4S_2_60](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
+[RZF4S_2_92(Fix)](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
 
 [SAM Enhanced Animations 1.4.1](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
 
@@ -174,7 +174,7 @@
 
 [TattooAfterRape1.1.2](https://www.loverslab.com/files/file/11538-aaf-tattoo-after-rape-1182020/)
 
-[TortureDevices 2.21](https://www.loverslab.com/files/file/3341-torturedevices/)
+[TortureDevices 2.22](https://www.loverslab.com/files/file/3341-torturedevices/)
 
 [UpToNoGood_2](https://www.loverslab.com/files/file/32445-up-to-no-good/)
 
