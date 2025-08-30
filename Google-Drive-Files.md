@@ -1,8 +1,8 @@
 [Black Desert Online Hairs](https://drive.google.com/file/d/1J3Ow4zL-Gg0Nss-mwPc4ZzBcZn3kGTsn)
 
 > [!TIP]
-> If the google drive link does not work, try [this MEGA link](https://mega.nz/file/TchXzQ4T#HXqaBbbub14sZ2MSfKpGboqoB3ehSdOaU1pRS3suZH4).  
-> ***YOU ONLY NEED THE FILE ONE TIME, EITHER FROM GOOGLE OR MEGA***
+> If the google drive link for ***Black Desert Online Hairs*** does not work, try [this MEGA link](https://mega.nz/file/TchXzQ4T#HXqaBbbub14sZ2MSfKpGboqoB3ehSdOaU1pRS3suZH4).  
+> ***YOU ONLY NEED THE FILE ONE TIME, EITHER FROM GOOGLE OR MEGA.***
 
 [FusionGirl-0223](https://drive.google.com/uc?id=17risPk85w0kQcdNicacpE8krW8tKF3sM&export=download)
 
