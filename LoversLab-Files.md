@@ -10,9 +10,9 @@
 
 [AAF Spectators v1.4](https://www.loverslab.com/files/file/11703-aaf-spectators/)
 
-[AAF Violate Purgatory 1.2](https://www.loverslab.com/files/file/9736-bad-end-purgatory/)
-
 [AAF-Creature-Resources v1.1.6-1](https://www.loverslab.com/files/file/9465-aaf-creature-resources/)
+
+[AAFTurnTheLightON_v1.0.0](https://www.loverslab.com/files/file/10691-aaf-turn-the-light-on/)
 
 [AAF_AutonomyEnhanced_v3.305beta](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
 
@@ -48,6 +48,8 @@
 
 [CombatStripLite1.6.1](https://www.loverslab.com/files/file/5275-combat-strip-lite-6142022/)
 
+[ComMoisturizer_v1_05](https://www.loverslab.com/files/file/25514-commonwealth-moisturizer/)
+
 [Commonwealth Captives NPC Patch 1.0.7](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
 
 [Commonwealth Captives v1.12](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
@@ -65,8 +67,6 @@
 [Custom Moans v1.2](https://www.loverslab.com/files/file/10416-custom-moans/)
 
 [Daily Life Of Hookers](https://www.loverslab.com/files/file/19613-daily-life-of-hookers/)
-
-[DangerousNights_V_0_38](https://www.loverslab.com/files/file/12719-aaf-dangerous-nights/)
 
 [DanksMagsV2](https://www.loverslab.com/files/file/13262-danks-magazine-replacer/)
 
@@ -88,11 +88,11 @@
 
 [HellraiserFO4-LR](https://www.loverslab.com/files/file/16021-fallout-4-hellraiser-armor/)
 
-[Hospitality.0.0.2](https://www.loverslab.com/files/file/11360-aaf-hospitality/)
-
 [Human Resources 10 Voicefiles](https://www.loverslab.com/files/file/15000-human-resources/)
 
 [Human Resources 11c](https://www.loverslab.com/files/file/15000-human-resources/)
+
+[INVB_OverlayFramework v2.483](https://www.loverslab.com/files/file/14263-random-overlay-framework/)
 
 [Jinga's Closet 1 FG](https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481)
 
@@ -122,13 +122,15 @@
 
 [OCBPC-0.3-ZeX4](https://www.loverslab.com/files/file/18605-ocbpc-for-fallout-4/)
 
+[Pervert022](https://www.loverslab.com/files/file/37983-pervert-%E2%80%93-immersive-prostitution-and-harassment/)
+
 [Perverted Perks. Idior Slut Compatible](https://www.loverslab.com/files/file/2516-perverted-perks/)
 
 [Porcoverlays_esl_02a](https://www.loverslab.com/files/file/28232-porcupines-skin-overlays/)
 
 [PorcPubes_Esl_02a](https://www.loverslab.com/files/file/28178-porcupines-pubichairs/)
 
-[Provocative Perks v1.09.1](https://www.loverslab.com/files/file/24462-provocative-perks/)
+[Provocative Perks v1.11](https://www.loverslab.com/files/file/24462-provocative-perks/)
 
 [QUAAF Quiet v1.5e](https://www.loverslab.com/topic/175218-quaaf-quieter-balanced-animation-soundfx-v17e03/?tab=comments#comment-3495286)
 
@@ -150,11 +152,9 @@
 
 [Rogg No-Strip Items Manager v1.0.1](https://www.loverslab.com/files/file/5258-roggvirs-no-strip-items-manager/)
 
-[RSE_II_Resources_ESM (v1.0)](https://www.loverslab.com/files/file/9023-aaf-rse-ii-framework-resources-esm-011020/)
+[RZF4S_3_12(SoundFix)](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
 
-[RZF4S_2_92(Fix)](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
-
-[SAM Enhanced Animations 1.4.1](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
+[SAM Enhanced Animations 1.4.6](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
 
 [SAM Enhanced Animations for SC 1.3.0](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/#1)
 
