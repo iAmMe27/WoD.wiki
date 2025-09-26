@@ -92,8 +92,6 @@
 
 [Human Resources 11c](https://www.loverslab.com/files/file/15000-human-resources/)
 
-[INVB_OverlayFramework v2.483](https://www.loverslab.com/files/file/14263-random-overlay-framework/)
-
 [Jinga's Closet 1 FG](https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481)
 
 [KLPostersAdult_v_4_1](https://www.loverslab.com/files/file/9458-vault-tec-breeding-posters-adult-version/)
@@ -130,9 +128,9 @@
 
 [PorcPubes_Esl_02a](https://www.loverslab.com/files/file/28178-porcupines-pubichairs/)
 
-[Provocative Perks v1.11](https://www.loverslab.com/files/file/24462-provocative-perks/)
+[Provocative Perks v1.11.1](https://www.loverslab.com/files/file/24462-provocative-perks/)
 
-[QUAAF Quiet v1.5e](https://www.loverslab.com/topic/175218-quaaf-quieter-balanced-animation-soundfx-v17e03/?tab=comments#comment-3495286)
+[QUAAF Quiet v1.5e]("https://www.loverslab.com/topic/175218-quaaf-quieter-balanced-animation-soundfx-v17e03/?tab=comments#comment-3495286")
 
 [Raider Dismember Replacer Female](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
@@ -152,9 +150,9 @@
 
 [Rogg No-Strip Items Manager v1.0.1](https://www.loverslab.com/files/file/5258-roggvirs-no-strip-items-manager/)
 
-[RZF4S_3_12(SoundFix)](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
+[RZF4S_3_20](https://www.loverslab.com/files/file/27859-rohzima-fallout-4-sex-animations-for-aaf/)
 
-[SAM Enhanced Animations 1.4.6](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
+[SAM Enhanced Animations 1.4.7](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/)
 
 [SAM Enhanced Animations for SC 1.3.0](https://www.loverslab.com/files/file/24760-sam-enhanced-animations/#1)
 
