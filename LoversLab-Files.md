@@ -130,7 +130,7 @@
 
 [Provocative Perks v1.11.1](https://www.loverslab.com/files/file/24462-provocative-perks/)
 
-[QUAAF Quiet v1.5e]("https://www.loverslab.com/topic/175218-quaaf-quieter-balanced-animation-soundfx-v17e03/?tab=comments#comment-3495286")
+[QUAAF Quiet v1.5e](https://www.loverslab.com/topic/175218-quaaf-quieter-balanced-animation-soundfx-v17e03/?tab=comments#comment-3495286)
 
 [Raider Dismember Replacer Female](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
