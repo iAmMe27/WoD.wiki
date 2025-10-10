@@ -60,7 +60,7 @@
 
 [Crazy_Animations (Rug Version) - v2.7](https://www.loverslab.com/files/file/3288-crazy6987-sex-animation/)
 
-[CRX-2.2stable](https://www.loverslab.com/files/file/3432-crx-workshop-crosses/)
+[CRX-2.4](https://www.loverslab.com/files/file/3432-crx-workshop-crosses/)
 
 [CumOverlays v1.4](https://www.loverslab.com/files/file/13256-cum-overlays-scripted-edition/)
 
