@@ -14,8 +14,6 @@
 
 [AAFTurnTheLightON_v1.0.0](https://www.loverslab.com/files/file/10691-aaf-turn-the-light-on/)
 
-[AAF_AutonomyEnhanced_v3.305beta](https://www.loverslab.com/files/file/17954-aaf-autonomy-enhanced-redux/)
-
 [AAF_FamilyPlanningEnhanced_2.710](https://www.loverslab.com/files/file/8911-aaf-family-planning-enhanced-for-cbbe-fusion-girl-and-jane-bod/)
 
 [AAF_FPE_2.710_DLC_Doctors_Addon](https://www.loverslab.com/files/file/8911-aaf-family-planning-enhanced-for-cbbe-fusion-girl-and-jane-bod/#)
@@ -29,6 +27,8 @@
 [Alex Stripper Pole 3.2 B](https://www.loverslab.com/files/file/15341-stripper-pole/)
 
 [AllThingsNatural](https://www.loverslab.com/files/file/36675-all-things-natural/)
+
+[Animated Tentacles The Walking Dongs V1.45](https://www.loverslab.com/files/file/47534-animated-tentacles-the-walking-dongs-nuka-world-special-edition-vol-1/)
 
 [AnimationsAddonsAndFixes11.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
@@ -88,9 +88,13 @@
 
 [HellraiserFO4-LR](https://www.loverslab.com/files/file/16021-fallout-4-hellraiser-armor/)
 
+[HotPocketsBeta0.0.7rc3](https://www.loverslab.com/files/file/47512-hot-pockets/)
+
 [Human Resources 10 Voicefiles](https://www.loverslab.com/files/file/15000-human-resources/)
 
 [Human Resources 11c](https://www.loverslab.com/files/file/15000-human-resources/)
+
+[InCap_v1.02.1](https://www.loverslab.com/files/file/44709-indecent-captivity/)
 
 [Jinga's Closet 1 FG](https://www.loverslab.com/topic/157713-the-official-fusion-girl-175-armor-and-clothing-conversion-thread/?do=findComment&comment=4121481)
 
@@ -128,9 +132,11 @@
 
 [PorcPubes_Esl_02a](https://www.loverslab.com/files/file/28178-porcupines-pubichairs/)
 
+[PotC FGMP v1.20a FOMOD](https://www.loverslab.com/files/file/22387-potc-morph-patch/)
+
 [Provocative Perks v1.11.1](https://www.loverslab.com/files/file/24462-provocative-perks/)
 
-[QUAAF Quiet v1.5e](https://www.loverslab.com/topic/175218-quaaf-quieter-balanced-animation-soundfx-v17e03/?tab=comments#comment-3495286)
+[QUAAF Quiet v1.5e](https://www.loverslab.com/topic/175218-quaaf-quieter-balanced-animation-soundfx-v17e03/?tab=comments#comment-3495286")
 
 [Raider Dismember Replacer Female](https://www.loverslab.com/files/file/3079-nude-raider-corpse-decoration-replacer/)
 
@@ -161,6 +167,8 @@
 [Sex Education 1.22](https://www.loverslab.com/files/file/17248-sex-education/)
 
 [SexAttributes2.8.0](https://www.loverslab.com/files/file/5436-aaf-sex-attributes-framework-272020/)
+
+[SexAttributesArousalHelper1.905.3a-ESL](https://www.loverslab.com/files/file/46386-sex-attributes-addon-arousal-helper/)
 
 [SexHarassment1.20.4](https://www.loverslab.com/files/file/5487-aaf-sexual-harassment-11102023/)
 
