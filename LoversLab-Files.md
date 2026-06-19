@@ -28,7 +28,7 @@
 
 [AllThingsNatural](https://www.loverslab.com/files/file/36675-all-things-natural/)
 
-[Animated Tentacles The Walking Dongs V1.45](https://www.loverslab.com/files/file/47534-animated-tentacles-the-walking-dongs-nuka-world-special-edition-vol-1/)
+[Animated Tentacles The Walking Dongs V1.53](https://www.loverslab.com/files/file/47534-animated-tentacles-the-walking-dongs-nuka-world-special-edition-vol-1/)
 
 [AnimationsAddonsAndFixes11.0](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
