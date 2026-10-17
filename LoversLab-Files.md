@@ -56,7 +56,7 @@
 
 [ComMoisturizer_v1_05.zip](https://www.loverslab.com/files/file/25514-commonwealth-moisturizer/)
 
-[Commonwealth Captives NPC Patch 1.0.7.7z](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
+[Commonwealth Captives NPC Patch 1.0.9.7z](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
 
 [Commonwealth Captives v1.12.7z](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
 
