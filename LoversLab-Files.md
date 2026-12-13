@@ -34,6 +34,8 @@
 
 [AT The Walking Dongs 1.592.zip](https://www.loverslab.com/files/file/47534-animated-tentacles-the-walking-dongs-goldblum-86/)
 
+[AT The Walking Dongs v1.60.zip](https://www.loverslab.com/files/file/47512-hot-pockets/)
+
 [Better Living Through Cumistry v1.09.zip](https://www.loverslab.com/files/file/20173-better-living-through-cumistry/)
 
 [BiP_Fem.rar](https://www.loverslab.com/topic/208645-aaf-bound-in-public-8312023/page/25/#findComment-6815025)
@@ -56,7 +58,7 @@
 
 [ComMoisturizer_v1_05.zip](https://www.loverslab.com/files/file/25514-commonwealth-moisturizer/)
 
-[Commonwealth Captives NPC Patch 1.0.9.7z](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
+[Commonwealth Captives NPC Patch V10.0.7z](https://www.loverslab.com/files/file/19169-commonwealth-captives-more-female-captives/)
 
 [Commonwealth Captives v1.12.7z](https://www.loverslab.com/files/file/14493-commonwealth-captives/)
 
@@ -96,7 +98,7 @@
 
 [HellraiserFO4-LR.7z](https://www.loverslab.com/files/file/16021-fallout-4-hellraiser-armor/)
 
-[HotPocketsBeta0.0.7rc3.7z](https://www.loverslab.com/files/file/47512-hot-pockets/)
+[HotPockets0.0.8.7z](https://www.loverslab.com/files/file/47512-hot-pockets/)
 
 [Human Resources 10 Voicefiles.7z](https://www.loverslab.com/files/file/15000-human-resources/)
 
