@@ -32,9 +32,7 @@
 
 [AnimationsAddonsAndFixes11.0.7z](https://www.loverslab.com/files/file/10494-patch-for-animations-squirtcum-effects-cum-overlays-stages-fixes/)
 
-[AT The Walking Dongs 1.592.zip](https://www.loverslab.com/files/file/47534-animated-tentacles-the-walking-dongs-goldblum-86/)
-
-[AT The Walking Dongs v1.60.zip](https://www.loverslab.com/files/file/47512-hot-pockets/)
+[AT The Walking Dongs v1.60.zip](https://www.loverslab.com/files/file/47534-animated-tentacles-the-walking-dongs-goldblum-86/)
 
 [Better Living Through Cumistry v1.09.zip](https://www.loverslab.com/files/file/20173-better-living-through-cumistry/)
 
